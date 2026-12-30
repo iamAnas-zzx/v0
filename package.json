@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
+    "sandbox:build:dev": "node --env-file-if-exists=.env sandbpx-templates/next/build.dev.ts",
+    "sandbox:build:prod": "node --env-file-if-exists=.env sandbpx-templates/next/build.prod.ts",
     "start": "next start",
     "lint": "eslint"
   },
@@ -47,7 +49,7 @@
     "cmdk": "^1.1.1",
     "date-fns": "^4.1.0",
     "dotenv": "^17.4.2",
-    "e2b": "^2.36.0",
+    "e2b": "^2.51.0",
     "embla-carousel-react": "^8.6.0",
     "inngest": "^4.13.0",
     "input-otp": "^1.4.2",
